@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Job Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Fake Job Posting Detection</h1>
+
+    <form action="/predict" method="POST">
+
+        <label>Job Title</label>
+        <input type="text" name="title" required>
+
+        <label>Company Profile</label>
+        <textarea name="company"></textarea>
+
+        <label>Job Description</label>
+        <textarea name="description" required></textarea>
+
+        <label>Requirements</label>
+        <textarea name="requirements"></textarea>
+
+        <label>Salary</label>
+        <input type="text" name="salary">
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <h2>{{ result }}</h2>
+
+    <p>AI predictions are not proof of job authenticity.</p>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+    "model_name": "SVM",
+    "model_type": "Machine Learning",
+    "model_file": "best_ml_model.pkl",
+    "threshold": 0.5
+}
